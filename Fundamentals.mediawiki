@@ -1,6 +1,6 @@
-== object ==
+= Object =
 
-= Glossary =
+== Glossary ==
 
 Object
 * object: private memory (state) + set of operations
