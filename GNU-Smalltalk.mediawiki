@@ -1,0 +1,7 @@
+= General =
+
+List:
+* install:
+* REPL: <code>gst</code>
+* execute file: <code>gst <FILE> </code>
+* exit: Ctrl D
