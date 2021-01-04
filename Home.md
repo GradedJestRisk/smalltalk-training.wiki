@@ -1,1 +1,0 @@
-https://deprogrammaticaipsum.com/what-smalltalk-was-not/

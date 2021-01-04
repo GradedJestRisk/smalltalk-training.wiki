@@ -1,0 +1,5 @@
+List:
+* [https://squeak.org/documentation/terse_guide/ cheatsheet]
+* [https://deprogrammaticaipsum.com/the-absolute-no-frills-quite-ignorant-very-incomplete-and-certainly-flawed-beginners-guide-to-smalltalk/ beginner's guide]
+* [http://wiki.squeak.org/squeak/uploads/172/standard_v1_9-indexed.pdf ANSI standard]
+* [https://gitlab.com/akosma/Conway/-/tree/master/Smalltalk Game of Life]
