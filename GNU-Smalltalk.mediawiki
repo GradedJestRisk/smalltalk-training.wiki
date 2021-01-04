@@ -5,3 +5,16 @@ List:
 * REPL: <code>gst</code>
 * execute file: <code>gst <FILE> </code>
 * exit: Ctrl D
+
+
+= Automated test = 
+
+List:
+* [https://github.com/bonzini/smalltalk/blob/master/packages/sunit/SUnit.st S(malltalk)Unit]
+* <code>gst-sunit -f <FILENAME>.st</code>
+
+Not verbose on message
+<pre>
+ConwayTests>>##testBlinker 
+FAILURE: Assertion failed
+</pre>
