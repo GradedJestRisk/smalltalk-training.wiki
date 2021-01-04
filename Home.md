@@ -1,1 +1,1 @@
-Welcome to the smalltalk-training wiki!
+https://deprogrammaticaipsum.com/what-smalltalk-was-not/
