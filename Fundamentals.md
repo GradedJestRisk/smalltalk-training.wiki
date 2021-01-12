@@ -1,6 +1,6 @@
-= Object =
+# Object 
 
-== Glossary ==
+## Glossary 
 
 Object
 * object: private memory (state) + set of operations
@@ -20,9 +20,9 @@ System:
 * primitive method: an operation performed by Smalltalk Virtual Machine
 * system classes: the set of classes coming with Smalltalk system
 
-= expression =
+# Expression 
 
-== General ==
+## General 
 
 Sequence of character that described an object, named the value of the expression, which is evaluated
 
@@ -32,20 +32,19 @@ Sequence of character that described an object, named the value of the expressio
 * message (expression): determined by the method invoked
 * block (expression): representing deferred activities
 
-
-== Literals ==
+## Literals 
 Literal:
 * number: 1
 * (individual) character: '1'
 * strings of (characters): 'one'
 * symbols: #foo (?)
 * array: 
-** data structure, whose content is accessed by an integer index (one-based)
-** respond to messages, requesting access 
-** literal representation: sequence of literals (separated by space) <code>#(1 2 3)</code>
-** can mix types, and nest: <code>#((1 2 3) ('one' 2 ) 0 -1 )</code>
+  * data structure, whose content is accessed by an integer index (one-based)
+  * respond to messages, requesting access 
+  * literal representation: sequence of literals (separated by space) `#(1 2 3)`
+  * can mix types, and nest: `#((1 2 3) ('one' 2 ) 0 -1 )`
 
-== variable ==
+## variable 
 
 Identifier:
 * a letter
@@ -56,23 +55,23 @@ Accessibility:
 * shared: between objects (same class ?)- start with uppercase
 
 Assignment:
-* change the object refered to by a variable
+* change the object referred to by a variable
 * any an expression become an assignment by including the prefix (:= or left arrow)
 * type:
-** literal expression as in <code> quantity := 19 </code> means 'a literal expression that make the variable (named) quantity to refer to the (literal constant )number 19'
-** variable (name) expression as in <code> quantity := initialQuantity </code>
-* can be nested as in <code> quantity := initialQuantity := 1 </code>
+  * literal expression as in `quantity := 19` means 'a literal expression that make the variable (named) quantity to refer to the (literal constant)  number 19'
+  * variable (name) expression as in `quantity := initialQuantity`
+* can be nested as in `quantity := initialQuantity := 1 `</code>`
 
 Pseudo-variable name: 
 * identifier that refers to a special object
 * its value cannot be changed (may be constant or not)
 * constant
-** <code> true false </code>
-** <code> nil </code> for non-appropriate objects (eg. when a variable is not initialized)
+  * `true false`
+  * `nil` for non-appropriate objects (eg. when a variable is not initialized)
 * non-constant (depend on context)
-** self
-** super 
+  * self
+  * super 
 
-== Messages ==
+## Messages 
 
-== Blocks ==
+## Blocks
